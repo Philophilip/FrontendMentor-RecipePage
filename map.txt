@@ -1,0 +1,22 @@
+#Structure
+    -Body Container
+    -Content Container
+        -Image Container
+            -image
+        -Title Container
+            -Title
+            -Paragraph
+        -Prepration Container
+            -Heading
+            -List
+        -Ingredient Container
+            -Heading
+            -List
+        -Instruction Container
+            -Heading
+            -List Ordered
+        -Nutrition Container
+            -Paragraph
+            -Table
+        -Footer
+            -Links

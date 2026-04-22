@@ -1,0 +1,158 @@
+/*Initializing fonts*/
+:root {
+    --font-headings: "Young Serif", serif;
+    --font-paragraph: "Outfit", sans-serif;
+
+    /*Initializing Colors*/
+
+    --prepration-div: hsl(330, 100%, 98%);
+    --prepration-text: hsl(332, 51%, 32%);
+    --sub-headings: hsl(14, 45%, 36%);
+    --content-container: hsl(0, 0%, 100%);
+    --background-color: hsl(30, 54%, 90%);
+    --main-heading: hsl(24, 5%, 18%);
+    --list-heading: hsl(30, 10%, 34%);
+}
+
+/*Universal Styling*/
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: var(--font-paragraph);
+}
+
+body {
+    background-color: var(--background-color);
+}
+
+.content-container {
+    background-color: var(--content-container);
+    border-radius: 20px;
+    padding-bottom: 10px;
+}
+
+.container {
+    margin: 25px;
+
+}
+
+span {
+    font-weight: 600;
+}
+
+ul {
+    margin-left: 18px;
+    color: var(--list-heading);
+}
+
+li {
+    padding: 0px 0px 10px 20px;
+}
+
+ol {
+    margin-left: 18px;
+    color: var(--list-heading);
+}
+
+.image-container {
+    margin: 0px;
+}
+
+.title-container h1 {
+    margin-bottom: 23px;
+    color: var(--main-heading);
+    font-family: var(--font-headings);
+    font-weight: 550;
+}
+
+.title-container p {
+    color: var(--list-heading);
+    font-size: 16px;
+}
+
+.prepration-container {
+    padding: 20px;
+    background-color: var(--prepration-div);
+    border-radius: 10px;
+}
+
+.prepration-container h3 {
+    color: var(--prepration-text);
+}
+
+.heading {
+    margin-bottom: 18px;
+    font-size: 25px;
+    color: var(--sub-headings);
+    font-family: var(--font-headings);
+    font-weight: 400;
+}
+
+.ingredient-container {
+    padding-bottom: 30px;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.instruction-container {
+    padding-bottom: 30px;
+    border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.nutrition-container p {
+    color: var(--list-heading);
+    margin-bottom: 30px;
+}
+
+.nutrition-container table {
+    color: var(--list-heading);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+
+td {
+    padding: 12px 0px;
+}
+
+td:first-child {
+    width: 50%;
+}
+
+tr:not(:last-child) td {
+    border-bottom: 1px solid rgb(194, 190, 190);
+}
+
+td:last-child {
+    text-align: left;
+    color: var(--sub-headings);
+    font-weight: 600;
+}
+
+.attribution {
+    font-size: 0.678rem;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+@media (min-width: 768px) {
+
+    .content-container {
+        max-width: 750px;
+        margin: 100px auto;
+        border-radius: 20px;
+    }
+
+    .image-container img {
+        border-radius: 20px;
+        margin-top: 20px;
+    }
+
+    .image-container {
+        margin: 25px;
+    }
+
+}
