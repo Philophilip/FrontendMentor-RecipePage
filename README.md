@@ -57,7 +57,7 @@ While building this project, I practiced:
 
 ## 🔗 Live Demo
 
-Live Site: *(Add your deployed link here once hosted)*
+Live Site: https://frontend-mentor-recipe-page-eta-seven.vercel.app/
 
 ---
 
